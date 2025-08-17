@@ -1,0 +1,44 @@
+# FastAPI and web server
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Database
+sqlalchemy
+alembic
+psycopg2-binary
+
+# Authentication
+pyjwt
+passlib[bcrypt]
+python-jose[cryptography]
+
+# Background tasks
+celery[redis]
+redis
+
+# AI and Text Processing
+openai
+tiktoken
+pypdf2
+python-docx
+ebooklib
+
+# File processing and storage
+aiofiles
+supabase
+python-magic
+
+# Environment and configuration
+python-dotenv
+pydantic-settings
+email-validator
+
+# HTTP client
+httpx
+
+# Development
+pytest
+pytest-asyncio
+black
+isort
